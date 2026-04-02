@@ -1,25 +1,38 @@
-# Program
-🚀 SKPTV V2 - Initial Release (v1.2.1-alpha)
-Welcome to the first alpha release of SKPTV V2. This version introduces a completely rebuilt core, focusing on a premium Android TV interface and high-performance streaming stability.
+# 🚀 SKPTV V2 - Program Core
 
-🛠️ Key Technical Features
-Modern Android TV UI: A fully native Compose-based interface designed for D-Pad navigation.
+Welcome to the official repository for **SKPTV V2 (Program)**. This version marks the transition to a more stable, secure, and high-performance Android TV experience.
 
-Smart Grid EPG: Enhanced Electronic Program Guide with real-time data mapping and smooth scrolling.
+### 📦 Latest Release
+**Version:** `1.2.1-alpha`  
+**Status:** Initial Alpha Testing
 
-Dynamic Category Sync: Improved state management for seamless category switching even during active playback.
+---
 
-Optimized Media Core: Powered by ExoPlayer with custom HLS/MPEG-DASH handling for low-latency streaming.
+### 🛠️ Core Features & Updates
 
-🛡️ Security & Access Control
-Active Session Validation: Integrated logic for 1-User-1-Device enforcement.
+* **Modern Android TV UI:** Rebuilt using Jetpack Compose for a native, fast, and smooth D-Pad navigation experience.
+* **Smart Grid EPG:** Advanced Electronic Program Guide with optimized real-time data mapping.
+* **Dynamic State Management:** Seamless category filtering and channel switching, even during active media playback.
+* **High-Performance Streaming:** Integrated with a custom ExoPlayer core for low-latency HLS/DASH streaming.
 
-Device Identity Check: Hardened device-binding to prevent unauthorized account sharing.
+---
 
-Anti-Sniffing Measures: Initial implementation of traffic protection to secure streaming links.
+### 🛡️ Security & Access Control
 
-📝 Release Notes
-This is an Alpha release. Features are still being optimized, and we are actively working on a real-time heartbeat system to enhance user monitoring and session security in the upcoming updates.
+This project prioritizes content security and bandwidth protection:
+* **Active Session Validation:** Enforced 1-User-1-Device policy to prevent account leaks.
+* **Device Binding:** Hardened identification to ensure only authorized hardware can access the stream.
+* **Traffic Protection:** Initial implementation of anti-sniffing measures to secure streaming links from external tools.
+
+---
+
+### 📝 Roadmap & Future Updates
+- [ ] Real-time Heartbeat System (Activity Monitoring)
+- [ ] Automatic Session Kick (Force Logout on new device login)
+- [ ] Advanced Traffic Encryption (Anti-Scrape)
+
+---
+*Note: This is an Alpha release for internal testing and development purposes.*
 
 Sample Of Image
 <img width="1770" height="990" alt="image" src="https://github.com/user-attachments/assets/c2fa743c-4b00-48bc-ac88-b46bd2ba55ce" />
